@@ -1,7 +1,7 @@
-const API_BASE = 'http://localhost:5000/api/v1';
+const API_BASE = 'http://localhost:5000/api/events';
 
 export const getEvents = async () => {
-  const response = await fetch(`${API_BASE}/events`);
+  const response = await fetch(`${API_BASE}`);
   if (!response.ok) {
     throw new Error('Failed to fetch events');
   }
